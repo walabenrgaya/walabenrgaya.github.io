@@ -1,0 +1,1 @@
+import{c as e,p as t}from"./react-three-fiber.esm-C0FfwxEH.js";function n(n){return new e().setStyle(getComputedStyle(document.documentElement).getPropertyValue(n).trim()||`#ffffff`,t)}var r=e=>n(e).convertLinearToSRGB();export{r as n,n as t};
